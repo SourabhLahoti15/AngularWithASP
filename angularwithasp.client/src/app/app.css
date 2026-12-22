@@ -1,0 +1,25 @@
+:host {
+  display: block;
+}
+
+.page-container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.temp-chip {
+  display: inline-block;
+  min-width: 32px;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  background: #edf4ff;
+  color: #1d4ed8;
+  font-weight: 500;
+}

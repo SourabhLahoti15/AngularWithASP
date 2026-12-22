@@ -1,0 +1,21 @@
+.hero-banner {
+  padding: 1.35rem 1.75rem;
+  border-radius: 10px;
+  background: linear-gradient(125deg, #4b6bfb 0%, #6355e8 50%, #7d52d2 100%);
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.2);
+  margin-bottom: 1.25rem;
+}
+
+.hero-banner h2 {
+  margin: 0 0 0.3rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.hero-banner p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.9);
+}
